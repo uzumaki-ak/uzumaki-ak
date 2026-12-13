@@ -27,7 +27,7 @@ Anime map:
   />
 </p>
 
-<h1 align="center">ANIKESH KUMAR</h1>
+<h1 align="center">UZUMAKI-AK</h1>
 
 <p align="center">
   <strong>SOFTWARE ENGINEER // WEB · MOBILE · AI</strong>
@@ -39,7 +39,7 @@ Anime map:
   or another engineering rabbit hole I definitely did not plan for.
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://anikeshiro.vercel.app">
     <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
@@ -52,7 +52,7 @@ Anime map:
   <a href="https://github.com/uzumaki-ak">
     <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
+</p> -->
 
 <p align="center">
   <img
@@ -70,7 +70,7 @@ Anime map:
 <td width="62%" valign="top">
 
 ```ts
-const anikesh = {
+const uzumaki = {
   base: "New Delhi, India",
   education: "B.Tech CSE @ Maharshi Dayanand University",
 
