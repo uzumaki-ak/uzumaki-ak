@@ -1,5 +1,5 @@
 <!--
-ANIKESH KUMAR — GitHub Profile README / V3
+UZUMAKI_AK — GitHub Profile README / V3
 
 Design goals:
 - engineering-first, anime-personality second
